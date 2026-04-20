@@ -2,6 +2,8 @@
 
 WhatsApp-based automated booking system. Customers can book services via WhatsApp automatically.
 
+---
+
 ## 📺 Live Demo
 
 [![WhatsApp Booking System Demo](https://img.youtube.com/vi/ItshRKQ8NxQ/0.jpg)](https://youtu.be/ItshRKQ8NxQ)
@@ -32,6 +34,21 @@ WhatsApp-based automated booking system. Customers can book services via WhatsAp
 
 ---
 
+## 📖 How It Works
+WhatsApp → Twilio → Flask → Airtable → Reply → Admin Panel
+
+text
+
+1. Customer sends message to WhatsApp number
+2. Twilio forwards message to Flask webhook
+3. System parses message and checks availability
+4. Booking saved in Airtable database
+5. Confirmation sent back to customer via WhatsApp
+6. Admin manages all bookings from web panel
+7. Owner receives WhatsApp notification for new bookings
+
+---
+
 ## 🚀 Quick Start
 
 ```bash
@@ -39,6 +56,7 @@ git clone https://github.com/jasoncl007/whatsapp-booking-system.git
 cd whatsapp-booking-system
 pip install -r requirements.txt
 python app.py
+Then open: http://localhost:5000/admin
 
 📂 Project Structure
 text
@@ -54,6 +72,4 @@ Fiverr	https://www.fiverr.com/s/gDbPkmL
 LinkedIn	https://www.linkedin.com/in/muhammad-kamrul-hasan-8048a061/
 GitHub	jasoncl007
 YouTube	Demo Video
-Email jasoncl007@gmail.com
-📄 License
-Commercial License - Contact for pricing
+Email	jasoncl007@gmail.com
